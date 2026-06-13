@@ -16,7 +16,7 @@ export const catalog = {
         },
         {
           id: 'type-b',
-          name: 'Froms',
+          name: 'Forms',
           programs: [
             { id: 'program-1', name: 'DP/DPC' },
             { id: 'program-2', name: 'HO/HOC' },
