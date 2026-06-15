@@ -5,31 +5,26 @@ export const catalog = {
       name: 'Louisiana',
       types: [
         {
-          id: 'type-a',
+          id: 'UW',
           name: 'Manuals',
           programs: [
-            { id: 'program-1', name: 'DP/DPC' },
-            { id: 'program-2', name: 'HO/HOC' },
-            { id: 'program-3', name: 'MH1/MHC' },
-            { id: 'program-4', name: 'MH3' }
+            { id: 'DP/DPC', name: 'DP/DPC' },
+            { id: 'HO/HOC', name: 'HO/HOC' },
+            { id: 'MH1/MHC', name: 'MH1/MHC' },
+            { id: 'MH3', name: 'MH3' }
           ]
         },
         {
-          id: 'type-b',
+          id: 'Forms',
           name: 'Forms',
           programs: [
-            { id: 'program-1', name: 'DP/DPC' },
-            { id: 'program-2', name: 'HO/HOC' },
-            { id: 'program-3', name: 'MH1/MHC' },
-            { id: 'program-4', name: 'MH3' }
+            { id: 'DP/DPC', name: 'DP/DPC' },
+            { id: 'HO/HOC', name: 'HO/HOC' },
+            { id: 'MH1/MHC', name: 'MH1/MHC' },
+            { id: 'MH3', name: 'MH3' }
           ]
         }
       ]
     }
   ]
-};
-
-export const fakeCitationResponse = {
-  answer:
-    'The answer is scoped to the selected states, types, and programs. The backend response should stay brief and attach every source used to produce the answer.'
 };
